@@ -1,0 +1,15 @@
+server:
+  listen_address: "0.0.0.0"
+  port: 8080
+
+proxy:
+  target_url: "https://github.com" # Default target
+  tls_verify: false # Skip SSL verification for HTTPS inspection
+
+admin:
+  username: "admin"
+  password: "securepassword123"
+
+logs:
+  level: "info"
+  format: "json" # json or text
